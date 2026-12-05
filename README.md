@@ -1,4 +1,8 @@
-# 🏫 Al-Manar University Schedule & Academic Management System
+# Al-Manar College Portal
+
+An academic management portal for Al-Manar College, built with React, Node.js, Express, Prisma, and PostgreSQL. It brings together student-facing schedules, administrative schedule management, authentication, role-based access, and institutional notifications.
+
+> **Project identity:** This repository is the dedicated Al-Manar College portal. It is separate from the broader Yemen Universities Student System; shared technical foundations do not make the two products the same project.
 
 [![Node.js](https://img.shields.io/badge/Node.js-v18%2B-green.svg)](https://nodejs.org)
 [![React](https://img.shields.io/badge/React-v18-blue.svg)](https://react.dev)
@@ -6,7 +10,7 @@
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14%2B-336791.svg)](https://postgresql.org)
 [![License](https://img.shields.io/badge/license-ISC-green.svg)](LICENSE)
 
-> A production-ready, full-stack academic schedule management system designed for **Al-Manar University**. Features dynamic class timetables, real-time schedule overrides, automated WhatsApp notification digests, CAPTCHA-protected authentication, and multi-portal role-based access control (RBAC).
+> A full-stack academic schedule management system designed for **Al-Manar College**. Deployment readiness must be established through current environment, security, and acceptance testing—not inferred from the feature list. Features dynamic class timetables, real-time schedule overrides, automated WhatsApp notification digests, CAPTCHA-protected authentication, and multi-portal role-based access control (RBAC).
 
 ---
 
@@ -58,8 +62,8 @@ graph TD
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone https://github.com/mghalaosimi-web/manar-schedule-system.git
-cd manar-schedule-system
+git clone https://github.com/mghalaosimi-web/almanar-college-portal.git
+cd almanar-college-portal
 npm install
 ```
 
