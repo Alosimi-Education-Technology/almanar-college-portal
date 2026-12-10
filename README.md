@@ -1,5 +1,8 @@
 # Al-Manar College Portal
 
+> Part of the M.GH.AL Technology Ecosystem  
+> Developed and maintained by **Mohammed Ghaleb Alaosimi**.
+
 An academic management portal for Al-Manar College, built with React, Node.js, Express, Prisma, and PostgreSQL. It brings together student-facing schedules, administrative schedule management, authentication, role-based access, and institutional notifications.
 
 > **Project identity:** This repository is the dedicated Al-Manar College portal. It is separate from the broader Yemen Universities Student System; shared technical foundations do not make the two products the same project.
@@ -8,7 +11,6 @@ An academic management portal for Al-Manar College, built with React, Node.js, E
 [![React](https://img.shields.io/badge/React-v18-blue.svg)](https://react.dev)
 [![Prisma](https://img.shields.io/badge/Prisma-ORM-5A67D8.svg)](https://prisma.io)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14%2B-336791.svg)](https://postgresql.org)
-[![License](https://img.shields.io/badge/license-ISC-green.svg)](LICENSE)
 
 > A full-stack academic schedule management system designed for **Al-Manar College**. Deployment readiness must be established through current environment, security, and acceptance testing—not inferred from the feature list. Features dynamic class timetables, real-time schedule overrides, automated WhatsApp notification digests, CAPTCHA-protected authentication, and multi-portal role-based access control (RBAC).
 
@@ -124,6 +126,16 @@ manar-schedule-system/
 
 ---
 
-## 📄 License
+## License and source attribution
 
-This project is licensed under the ISC License.
+The repository does not currently contain a `LICENSE` file, and GitHub does not identify a repository license. The previous README statement referring to the ISC License is therefore not supported by a license file in this repository. The applicable license and any third-party source obligations must be verified before reuse or redistribution. This documentation change does not create or change licensing terms.
+
+## M.GH.AL Technology Ecosystem
+
+Part of the M.GH.AL Technology Ecosystem. Developed and maintained by **Mohammed Ghaleb Alaosimi**.
+
+- Website: https://mghalaosimi-web.vercel.app
+- GitHub: https://github.com/mghalaosimi-web
+- LinkedIn: https://www.linkedin.com/in/mohammed-alaosimi-038155443/
+- ORCID: https://orcid.org/0009-0000-6007-3170
+- Credly: https://www.credly.com/users/mohammed-ghaleb-al-aosimi
